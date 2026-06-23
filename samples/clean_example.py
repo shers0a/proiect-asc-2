@@ -1,20 +1,16 @@
 def aduna(a, b):
-    """Adună două numere."""
     return a + b
 
 
 def scade(a, b):
-    """Scade b din a."""
     return a - b
 
 
 def inmulteste(a, b):
-    """Înmulțește două numere."""
     return a * b
 
 
 def imparte(a, b):
-    """Împarte a la b. Returnează None dacă b este 0."""
     if b == 0:
         print("Eroare: împărțire la zero!")
         return None
@@ -22,7 +18,6 @@ def imparte(a, b):
 
 
 def calculator():
-    """Calculator simplu interactiv."""
     print("=== Calculator Simplu ===")
     print("Operații: +, -, *, /")
     print("Tastați 'exit' pentru a ieși.\n")

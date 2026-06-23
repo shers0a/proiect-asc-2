@@ -3,7 +3,6 @@ from .base_rule import BaseRule, Finding, RuleResult, Severity
 
 
 class SuspiciousImportsRule(BaseRule):
-    """Detectează importuri de module frecvent folosite de malware."""
 
     SUSPECT_MODULES = {
         "subprocess":  (Severity.HIGH,   "Permite execuția de comenzi sistem"),

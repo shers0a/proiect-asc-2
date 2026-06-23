@@ -16,7 +16,6 @@ from report import print_header, print_file_report, print_summary, Colors
 
 
 def main():
-    """Funcția principală — parsează argumentele și lansează scanarea."""
 
     parser = argparse.ArgumentParser(
         description="🛡️ Anti-Malware: Analizator Static de Cod",

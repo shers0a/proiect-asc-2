@@ -3,7 +3,6 @@ from .base_rule import BaseRule, Finding, RuleResult, Severity
 
 
 class NetworkIndicatorsRule(BaseRule):
-    """Detectează indicatori de comunicare în rețea (IP-uri, URL-uri, domenii)."""
 
     SUSPICIOUS_PORTS = {
         4444, 5555, 1337, 31337, 8080, 9090, 6666, 6667,

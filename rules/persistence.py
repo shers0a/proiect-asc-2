@@ -3,7 +3,6 @@ from .base_rule import BaseRule, Finding, RuleResult, Severity
 
 
 class PersistenceRule(BaseRule):
-    """Detectează mecanisme de persistență în sistem."""
 
     PATTERNS = [
         (

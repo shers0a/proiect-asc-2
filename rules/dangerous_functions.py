@@ -3,7 +3,6 @@ from .base_rule import BaseRule, Finding, RuleResult, Severity
 
 
 class DangerousFunctionsRule(BaseRule):
-    """Detectează apeluri de funcții periculoase care pot executa cod arbitrar."""
 
     DANGEROUS_CALLS = [
         (

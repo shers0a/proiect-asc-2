@@ -3,7 +3,6 @@ from .base_rule import BaseRule, Finding, RuleResult, Severity
 
 
 class ObfuscationRule(BaseRule):
-    """Detectează tehnici de obfuscare a codului."""
 
     @property
     def name(self) -> str:

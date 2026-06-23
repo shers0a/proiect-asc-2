@@ -4,7 +4,6 @@ from typing import List
 
 
 class Colors:
-    """Coduri ANSI pentru colorarea textului în terminal."""
     RESET     = "\033[0m"
     BOLD      = "\033[1m"
     DIM       = "\033[2m"
@@ -23,7 +22,6 @@ class Colors:
 
     @staticmethod
     def disable():
-        """Dezactivează culorile (pentru redirect în fișier)."""
         for attr in dir(Colors):
             if attr.isupper() and not attr.startswith("_"):
                 setattr(Colors, attr, "")
@@ -52,7 +50,6 @@ VERDICT_STYLES = {
 
 
 def print_header():
-    """Afișează header-ul programului."""
     print()
     print(f"{Colors.CYAN}{Colors.BOLD}{'═' * 65}{Colors.RESET}")
     print(f"{Colors.CYAN}{Colors.BOLD}   🛡️  ANTI-MALWARE  —  Analizator Static de Cod{Colors.RESET}")
@@ -61,17 +58,10 @@ def print_header():
 
 
 def print_separator():
-    """Afișează o linie separatoare."""
     print(f"{Colors.DIM}{'─' * 65}{Colors.RESET}")
 
 
 def print_file_report(scan_result: ScanResult):
-    """
-    Afișează raportul complet pentru un singur fișier scanat.
-
-    Args:
-        scan_result: Rezultatul scanării fișierului.
-    """
     print(f"\n{Colors.BOLD}📄 Fișier: {Colors.CYAN}{scan_result.file_path}{Colors.RESET}")
     print_separator()
 
@@ -139,12 +129,6 @@ def print_file_report(scan_result: ScanResult):
 
 
 def print_summary(results: List[ScanResult]):
-    """
-    Afișează un rezumat final dacă s-au scanat mai multe fișiere.
-
-    Args:
-        results: Lista de rezultate ale scanării.
-    """
     if len(results) <= 1:
         return
 
